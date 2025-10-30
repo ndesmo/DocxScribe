@@ -1,16 +1,15 @@
 # ----------------------------------------------------------------
-# 1. Project-Specific Files (DO NOT COMMIT THESE)
+# 1. Project-Specific Files (DocxScribe)
 # ----------------------------------------------------------------
 
 # Ignore all files in the output directory
 output/*
-
 # But DO commit the .gitkeep file so the folder exists
 !output/.gitkeep
 
-# Ignore all user-added docx files in the input folder
-# This way, only your "sample.docx" is ever committed
-input/*.docx
+# Ignore everything in the input directory
+input/*
+# But DO commit the single sample.docx file
 !input/sample.docx
 
 # Ignore the final generated files (in case they end up in root)

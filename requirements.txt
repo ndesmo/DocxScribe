@@ -1,0 +1,7 @@
+python-docx
+ollama
+langchain
+pydantic
+langchain-text-splitters
+langchain-community
+langchain-ollama
